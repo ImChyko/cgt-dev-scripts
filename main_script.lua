@@ -1,6 +1,4 @@
 ```lua
--- Laporan error dan script Lua sumber tidak tersedia, jadi perbaikan spesifik belum dapat dibuat.
-pcall(function()
-    Sleep(-1)
-end)
+-- Kode sumber dan detail error tidak tersedia untuk diperbaiki.
+Sleep(-1)
 ```
