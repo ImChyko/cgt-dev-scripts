@@ -1,8 +1,6 @@
-print("[DEV] Script berhasil dimuat dari GitHub!")
-
--- Kita sengaja bikin error di sini untuk ngetes sistem Auto-Fix
-local angka = 10
-local pembagi = 0
-local hasil = angka / pembagi
-
-error("Ini error buatan untuk ngetes AI Auto-Fix!")
+```lua
+-- Laporan error dan script Lua sumber tidak tersedia, jadi perbaikan spesifik belum dapat dibuat.
+pcall(function()
+    Sleep(-1)
+end)
+```
