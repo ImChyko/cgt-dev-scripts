@@ -1,2 +1,3 @@
+local data = nil
 Log("`3[UMPAN]`0 Script mulai jalan...")
-error("Ini error beneran dari dalam script!")
+data.bikin_crash = true -- Ini bakal bikin error 'attempt to index a nil value'
