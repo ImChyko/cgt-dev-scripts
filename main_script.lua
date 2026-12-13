@@ -1,3 +1,2 @@
--- Ini akan bikin Lua crash beneran
-local data = nil
-data.ini_bakal_error = "beneran error!"
+Log("`3[UMPAN]`0 Script mulai jalan...")
+error("Ini error beneran dari dalam script!")
