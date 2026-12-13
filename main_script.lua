@@ -1,4 +1,3 @@
-local angka = 10
-local pembagi = 0
-local hasil = angka / pembagi -- Ini bakal bikin error
-print(hasil)
+-- Ini akan bikin Lua crash beneran
+local data = nil
+data.ini_bakal_error = "beneran error!"
